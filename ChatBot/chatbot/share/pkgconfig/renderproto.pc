@@ -1,0 +1,7 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+includedir=${prefix}/include
+
+Name: RenderProto
+Description: Render extension headers
+Version: 0.11.1
+Cflags: -I${includedir}

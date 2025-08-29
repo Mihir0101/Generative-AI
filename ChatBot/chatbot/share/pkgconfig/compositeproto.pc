@@ -1,0 +1,7 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+includedir=${prefix}/include
+
+Name: CompositeExt
+Description: Composite extension headers
+Version: 0.4.2
+Cflags: -I${includedir}

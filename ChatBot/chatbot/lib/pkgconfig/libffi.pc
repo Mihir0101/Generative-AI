@@ -1,0 +1,11 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+toolexeclibdir=${libdir}
+includedir=/home/petpooja-979/Desktop/chatbot1/chatbot/include
+
+Name: libffi
+Description: Library supporting Foreign Function Interfaces
+Version: 3.4.4
+Libs: -L${toolexeclibdir} -lffi
+Cflags: -I${includedir}

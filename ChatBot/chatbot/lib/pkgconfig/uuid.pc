@@ -1,0 +1,11 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+exec_prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+libdir=/home/petpooja-979/Desktop/chatbot1/chatbot/lib
+includedir=/home/petpooja-979/Desktop/chatbot1/chatbot/include
+
+Name: uuid
+Description: Universally unique id library
+Version: 2.32.1
+Requires:
+Cflags: -I${includedir}/uuid
+Libs: -L${libdir} -luuid

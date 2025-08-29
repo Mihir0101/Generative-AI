@@ -1,0 +1,7 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+includedir=${prefix}/include
+ 
+Name: PresentProto
+Description: Present extension headers
+Version: 1.4
+Cflags: -I${includedir}

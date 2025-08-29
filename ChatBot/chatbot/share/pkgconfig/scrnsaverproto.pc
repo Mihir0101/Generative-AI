@@ -1,0 +1,7 @@
+prefix=/home/petpooja-979/Desktop/chatbot1/chatbot
+includedir=${prefix}/include
+ 
+Name: ScrnSaverProto
+Description: ScrnSaver extension headers
+Version: 1.2.3
+Cflags: -I${includedir}
